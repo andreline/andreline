@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="t d">
+  <title id="t">QA Orchestrator · plugin para Claude Code de engenharia de qualidade com IA</title>
+  <desc id="d">Card do projeto QA Orchestrator, open source sob licença MIT, versão 0.2.0: 14 skills, 7 agentes especializados, 5 hooks de segurança e 160 testes automatizados do próprio plugin, com demonstração real em 6 laboratórios do QARENA.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07070f"/><stop offset=".6" stop-color="#121033"/><stop offset="1" stop-color="#2a1206"/></linearGradient>
+    <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+    <style>
+      .h{font:800 38px 'Segoe UI','Inter',system-ui,sans-serif;fill:#fff}
+      .p{font:500 16px 'Segoe UI','Inter',system-ui,sans-serif;fill:#cfd2f5}
+      .k{font:700 11.5px 'Cascadia Code',Consolas,monospace;letter-spacing:1.4px}
+      .big{font:800 34px 'Segoe UI','Inter',system-ui,sans-serif;fill:#fff}
+      .s{font:500 12.5px 'Segoe UI','Inter',system-ui,sans-serif;fill:#a9b0e0}
+      .chip{font:600 12.5px 'Segoe UI','Inter',system-ui,sans-serif;fill:#e9e6ff}
+      .m{font:500 13px 'Cascadia Code',Consolas,monospace}
+    </style>
+  </defs>
+  <rect width="1200" height="420" rx="22" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="417" rx="21" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <rect x="40" y="36" width="182" height="28" rx="14" fill="#2a1406" stroke="#f97316"/><text x="131" y="55" text-anchor="middle" class="k" fill="#ffb27a">CLAUDE CODE PLUGIN</text>
+  <rect x="232" y="36" width="150" height="28" rx="14" fill="#0d2a1b" stroke="#22c55e"/><text x="307" y="55" text-anchor="middle" class="k" fill="#86efac">OPEN SOURCE · MIT</text>
+  <rect x="392" y="36" width="88" height="28" rx="14" fill="#101536" stroke="#3b4a92"/><text x="436" y="55" text-anchor="middle" class="k" fill="#b7c0ff">v0.2.0</text>
+  <text x="40" y="112" class="h">QA Orchestrator</text>
+  <text x="40" y="144" class="p">Transforma um requisito, uma issue ou um documento em uma validação de qualidade</text>
+  <text x="40" y="166" class="p">completa e auditável: nenhum cenário aprovado sem execução e evidência.</text>
+
+  <!-- real numbers -->
+  <g>
+    <rect x="40" y="194" width="130" height="86" rx="14" fill="#0c1035" stroke="#2c3577"/><text x="58" y="240" class="big">14</text><text x="58" y="264" class="s">skills</text>
+    <rect x="182" y="194" width="130" height="86" rx="14" fill="#0c1035" stroke="#2c3577"/><text x="200" y="240" class="big">7</text><text x="200" y="264" class="s">agentes</text>
+    <rect x="324" y="194" width="130" height="86" rx="14" fill="#0c1035" stroke="#2c3577"/><text x="342" y="240" class="big">5</text><text x="342" y="264" class="s">hooks</text>
+    <rect x="466" y="194" width="130" height="86" rx="14" fill="#0c1035" stroke="#2c3577"/><text x="484" y="240" class="big">160</text><text x="484" y="264" class="s">testes do plugin</text>
+  </g>
+
+  <!-- features -->
+  <g>
+    <text x="40" y="314" class="k" fill="#a855f7">O QUE ELE FAZ</text>
+    <g transform="translate(40 326)">
+      <rect width="196" height="30" rx="15" fill="#151a45"/><text x="98" y="20" text-anchor="middle" class="chip">requisitos e impacto</text>
+      <rect x="204" width="160" height="30" rx="15" fill="#151a45"/><text x="284" y="20" text-anchor="middle" class="chip">estratégia e riscos</text>
+      <rect x="372" width="176" height="30" rx="15" fill="#151a45"/><text x="460" y="20" text-anchor="middle" class="chip">execução web e API</text>
+      <rect y="38" width="168" height="30" rx="15" fill="#151a45"/><text x="84" y="58" text-anchor="middle" class="chip">triagem de defeitos</text>
+      <rect x="176" y="38" width="186" height="30" rx="15" fill="#151a45"/><text x="269" y="58" text-anchor="middle" class="chip">evidências com SHA-256</text>
+      <rect x="370" y="38" width="178" height="30" rx="15" fill="#151a45"/><text x="459" y="58" text-anchor="middle" class="chip">auditoria independente</text>
+    </g>
+  </g>
+
+  <!-- terminal -->
+  <g transform="translate(640 194)">
+    <rect width="520" height="190" rx="14" fill="#05060d" stroke="#2c3577"/>
+    <circle cx="20" cy="18" r="5" fill="#ec4899"/><circle cx="38" cy="18" r="5" fill="#f97316"/><circle cx="56" cy="18" r="5" fill="#22d3ee"/>
+    <text x="20" y="52" class="m" fill="#8f96d6">&gt; <tspan fill="#f97316">/qa-orchestrator:qa-orchestrate</tspan> <tspan fill="#e9e6ff">issue#42</tspan></text>
+    <text x="20" y="78" class="m" fill="#22d3ee">✓ <tspan fill="#cfd2f5">requisitos → riscos → estratégia → cenários</tspan></text>
+    <text x="20" y="100" class="m" fill="#22d3ee">✓ <tspan fill="#cfd2f5">execução com evidência · triagem</tspan></text>
+    <text x="20" y="122" class="m" fill="#22d3ee">✓ <tspan fill="#cfd2f5">auditoria independente · relatório pt-BR/en</tspan></text>
+    <text x="20" y="152" class="m" fill="#ec4899">demo real: <tspan fill="#e9e6ff">6 laboratórios do QARENA</tspan></text>
+    <text x="20" y="174" class="m" fill="#ec4899">gabarito: <tspan fill="#e9e6ff">28 de 31 bugs, 0 falsos positivos</tspan></text>
+  </g>
+  <text x="640" y="400" class="s">hooks bloqueiam segredos, ações destrutivas e publicação sem aprovação</text>
+</svg>

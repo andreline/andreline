@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t d">
+  <title id="t">Ciclo de engenharia de qualidade, da concepção à produção</title>
+  <desc id="d">Oito etapas em ciclo: requisitos e impacto, riscos, estratégia, desenho de testes, automação, execução com evidências, CI/CD e produção com observabilidade, voltando à melhoria contínua. No centro, IA aplicada e governança atravessam todas as etapas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070f"/><stop offset="1" stop-color="#0d1236"/></linearGradient>
+    <linearGradient id="ring" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+    <radialGradient id="core" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f97316" stop-opacity=".35"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a855f7"/></marker>
+    <style>
+      .t{font:700 16px 'Segoe UI','Inter',system-ui,sans-serif;fill:#f1efff}
+      .s{font:500 12.5px 'Segoe UI','Inter',system-ui,sans-serif;fill:#a9b0e0}
+      .n{font:700 12px 'Cascadia Code',Consolas,monospace;fill:#22d3ee}
+      .box{fill:#0b1130;stroke:#2c3577;stroke-width:1.4}
+      .arc{fill:none;stroke:url(#ring);stroke-width:2.4;stroke-dasharray:6 8;animation:spin 30s linear infinite}
+      @keyframes spin{to{stroke-dashoffset:-280}}
+      @media (prefers-reduced-motion:reduce){.arc{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="560" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="558" rx="21" fill="none" stroke="#2a2f6b" stroke-width="1.5"/>
+  <text x="40" y="46" font-family="'Segoe UI',system-ui,sans-serif" font-weight="800" font-size="22" fill="#f4f2ff">Qualidade em todo o ciclo</text>
+  <text x="40" y="70" class="s">da concepção do produto ao acompanhamento em produção</text>
+
+  <!-- ring -->
+  <ellipse cx="600" cy="320" rx="330" ry="118" class="arc"/>
+  <circle cx="600" cy="320" r="120" fill="url(#core)"/>
+  <circle cx="600" cy="320" r="78" fill="#140d06" stroke="#f97316" stroke-width="2.2"/>
+  <text x="600" y="306" text-anchor="middle" font-family="'Segoe UI',system-ui,sans-serif" font-weight="800" font-size="17" fill="#ffd2b0">IA aplicada</text>
+  <text x="600" y="327" text-anchor="middle" class="s" fill="#f9b98a">agentes · skills · plugins</text>
+  <text x="600" y="346" text-anchor="middle" class="s" fill="#f9b98a">+ governança</text>
+
+  <!-- 8 stages (top row left→right, bottom row right→left) -->
+  <g>
+    <rect class="box" x="120" y="112" width="220" height="74" rx="14"/><text x="138" y="137" class="n">01</text><text x="166" y="138" class="t">Requisitos e impacto</text><text x="138" y="162" class="s">investigação, ambiguidades, dúvidas</text>
+    <rect class="box" x="362" y="96" width="220" height="74" rx="14"/><text x="380" y="121" class="n">02</text><text x="408" y="122" class="t">Riscos</text><text x="380" y="146" class="s">prevenção de falhas, áreas afetadas</text>
+    <rect class="box" x="618" y="96" width="220" height="74" rx="14"/><text x="636" y="121" class="n">03</text><text x="664" y="122" class="t">Estratégia</text><text x="636" y="146" class="s">escopo, perfis, massa, critérios</text>
+    <rect class="box" x="860" y="112" width="220" height="74" rx="14"/><text x="878" y="137" class="n">04</text><text x="906" y="138" class="t">Desenho de testes</text><text x="878" y="162" class="s">funcional, negativo, exploratório, E2E</text>
+
+    <rect class="box" x="860" y="452" width="220" height="74" rx="14"/><text x="878" y="477" class="n">05</text><text x="906" y="478" class="t">Automação</text><text x="878" y="502" class="s">web, mobile e API</text>
+    <rect class="box" x="618" y="470" width="220" height="74" rx="14"/><text x="636" y="495" class="n">06</text><text x="664" y="496" class="t">Execução e evidências</text><text x="636" y="520" class="s">triagem de defeitos, rastreabilidade</text>
+    <rect class="box" x="362" y="470" width="220" height="74" rx="14"/><text x="380" y="495" class="n">07</text><text x="408" y="496" class="t">CI/CD</text><text x="380" y="520" class="s">qualidade dentro dos pipelines</text>
+    <rect class="box" x="120" y="452" width="220" height="74" rx="14"/><text x="138" y="477" class="n">08</text><text x="166" y="478" class="t">Produção</text><text x="138" y="502" class="s">incidentes e causa raiz</text>
+  </g>
+  <g stroke="#a855f7" stroke-width="1.6" fill="none" marker-end="url(#arr)">
+    <path d="M340 140 H356"/><path d="M582 133 H612"/><path d="M838 140 H854"/>
+    <path d="M1070 186 Q1110 320 1070 448"/>
+    <path d="M860 490 H844"/><path d="M618 507 H588"/><path d="M362 500 H346"/>
+    <path d="M130 452 Q90 320 130 190"/>
+  </g>
+  <text x="54" y="326" class="s" fill="#ec4899" transform="rotate(-90 54 326)" text-anchor="middle">melhoria contínua · métricas · dashboards</text>
+  <text x="1146" y="326" class="s" fill="#22d3ee" transform="rotate(90 1146 326)" text-anchor="middle">documentação · auditoria · governança</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Ecossistema: QARENA e QA Orchestrator</title>
+  <desc id="d">Dois projetos independentes que se complementam. O QARENA oferece requisitos públicos, contas de teste e bugs plantados; o QA Orchestrator conduz a validação com IA e gera evidências; o gabarito do QARENA mede a precisão do plugin, e os erros viram melhorias genéricas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#05121c"/><stop offset=".5" stop-color="#090b22"/><stop offset="1" stop-color="#1a0d06"/></linearGradient>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a855f7"/></marker>
+    <style>
+      .h{font:800 22px 'Segoe UI','Inter',system-ui,sans-serif;fill:#fff}
+      .s{font:500 13px 'Segoe UI','Inter',system-ui,sans-serif;fill:#b9c0ea}
+      .l{font:600 12.5px 'Cascadia Code',Consolas,monospace;fill:#e9e6ff}
+      .flow{fill:none;stroke:#a855f7;stroke-width:2;stroke-dasharray:8 6;animation:f 2.4s linear infinite}
+      @keyframes f{to{stroke-dashoffset:-28}}
+      @media (prefers-reduced-motion:reduce){.flow{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="21" fill="none" stroke="#2a2f6b" stroke-width="1.5"/>
+  <rect x="40" y="58" width="300" height="184" rx="18" fill="#071c28" stroke="#22d3ee" stroke-width="1.8"/>
+  <text x="64" y="98" class="h">QARENA</text><text x="64" y="124" class="s">ambiente de prática</text>
+  <text x="64" y="158" class="s">· requisitos públicos por tela</text><text x="64" y="180" class="s">· contas de teste fictícias</text><text x="64" y="202" class="s">· 81 bugs plantados</text><text x="64" y="224" class="s">· gabarito na Central de Bugs</text>
+  <rect x="860" y="58" width="300" height="184" rx="18" fill="#1c0f06" stroke="#f97316" stroke-width="1.8"/>
+  <text x="884" y="98" class="h">QA Orchestrator</text><text x="884" y="124" class="s">engenharia de qualidade com IA</text>
+  <text x="884" y="158" class="s">· análise, estratégia e cenários</text><text x="884" y="180" class="s">· execução com evidências</text><text x="884" y="202" class="s">· triagem e auditoria</text><text x="884" y="224" class="s">· relatórios rastreáveis</text>
+  <path class="flow" d="M340 104 H856" marker-end="url(#a)"/><text x="600" y="94" text-anchor="middle" class="l">requisitos, perfis e massa de dados</text>
+  <path class="flow" d="M856 150 H344" marker-end="url(#a)"/><text x="600" y="140" text-anchor="middle" class="l">execução real no navegador e na API</text>
+  <path class="flow" d="M340 196 H856" marker-end="url(#a)"/><text x="600" y="186" text-anchor="middle" class="l">gabarito mede a precisão (sem consultar antes)</text>
+  <text x="600" y="262" text-anchor="middle" class="s" fill="#8f96d6">projetos independentes · erros do plugin viram melhorias genéricas, não regras para um sistema específico</text>
+</svg>

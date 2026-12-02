@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t d">
+  <title id="t">Engenharia de qualidade com inteligência artificial: o que eu construo</title>
+  <desc id="d">Três camadas. Núcleo: Claude IA e Claude Code. Construção: plugins, skills, agentes, arquitetura multiagentes, MCP, engenharia de contexto, orquestração e hooks de governança. Aplicação à qualidade: requisitos e impacto, estratégias e cenários, triagem de defeitos, evidências e relatórios, auditoria e governança, confiabilidade de soluções com IA.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070f"/><stop offset="1" stop-color="#140a30"/></linearGradient>
+    <radialGradient id="core" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f97316" stop-opacity=".45"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+    <style>
+      .h{font:800 22px 'Segoe UI','Inter',system-ui,sans-serif;fill:#f4f2ff}
+      .k{font:700 11px 'Cascadia Code',Consolas,monospace;letter-spacing:1.5px}
+      .t{font:700 15px 'Segoe UI','Inter',system-ui,sans-serif;fill:#f1efff}
+      .s{font:500 12px 'Segoe UI','Inter',system-ui,sans-serif;fill:#a9b0e0}
+      .orb{fill:none;stroke:#3a2f7a;stroke-width:1.3;stroke-dasharray:3 7}
+      .chip{fill:#0e1236;stroke-width:1.5}
+      .spin{animation:spin 60s linear infinite;transform-origin:600px 300px}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @media (prefers-reduced-motion:reduce){.spin{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="600" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="598" rx="21" fill="none" stroke="#2a2f6b" stroke-width="1.5"/>
+  <text x="40" y="48" class="h">Muito além do prompt</text>
+  <text x="40" y="72" class="s">idealizar, arquitetar, conduzir e validar soluções com engenharia assistida por IA</text>
+
+  <!-- orbits -->
+  <g class="spin"><circle cx="600" cy="320" r="150" class="orb"/><circle cx="600" cy="320" r="235" class="orb"/></g>
+  <circle cx="600" cy="320" r="110" fill="url(#core)"/>
+  <circle cx="600" cy="320" r="64" fill="#140d06" stroke="#f97316" stroke-width="2.4"/>
+  <text x="600" y="314" text-anchor="middle" font-family="'Segoe UI',system-ui,sans-serif" font-weight="800" font-size="18" fill="#ffd2b0">Claude</text>
+  <text x="600" y="334" text-anchor="middle" class="s" fill="#f9b98a">IA · Claude Code</text>
+
+  <!-- build layer (ring 1): 8 chips -->
+  <g>
+    <rect class="chip" stroke="#a855f7" x="534" y="140" width="132" height="34" rx="17"/><text x="600" y="162" text-anchor="middle" class="t">Plugins</text>
+    <rect class="chip" stroke="#a855f7" x="700" y="186" width="132" height="34" rx="17"/><text x="766" y="208" text-anchor="middle" class="t">Skills</text>
+    <rect class="chip" stroke="#a855f7" x="742" y="303" width="132" height="34" rx="17"/><text x="808" y="325" text-anchor="middle" class="t">Agentes</text>
+    <rect class="chip" stroke="#a855f7" x="690" y="420" width="164" height="34" rx="17"/><text x="772" y="442" text-anchor="middle" class="t">Multiagentes</text>
+    <rect class="chip" stroke="#22d3ee" x="534" y="466" width="132" height="34" rx="17"/><text x="600" y="488" text-anchor="middle" class="t">MCP</text>
+    <rect class="chip" stroke="#22d3ee" x="330" y="420" width="190" height="34" rx="17"/><text x="425" y="442" text-anchor="middle" class="t">Engenharia de contexto</text>
+    <rect class="chip" stroke="#22d3ee" x="318" y="303" width="140" height="34" rx="17"/><text x="388" y="325" text-anchor="middle" class="t">Orquestração</text>
+    <rect class="chip" stroke="#ec4899" x="356" y="186" width="160" height="34" rx="17"/><text x="436" y="208" text-anchor="middle" class="t">Hooks e governança</text>
+  </g>
+
+  <!-- applied to quality: side columns -->
+  <text x="40" y="128" class="k" fill="#ec4899">APLICADO À QUALIDADE</text>
+  <g>
+    <rect x="40" y="142" width="250" height="62" rx="12" fill="#0b1130" stroke="#2c3577"/><text x="58" y="168" class="t">Requisitos e impacto</text><text x="58" y="189" class="s">investigação e análise de impacto</text>
+    <rect x="40" y="216" width="250" height="62" rx="12" fill="#0b1130" stroke="#2c3577"/><text x="58" y="242" class="t">Estratégias e cenários</text><text x="58" y="263" class="s">planos e casos gerados e revisados</text>
+    <rect x="40" y="290" width="250" height="62" rx="12" fill="#0b1130" stroke="#2c3577"/><text x="58" y="316" class="t">Triagem de defeitos</text><text x="58" y="337" class="s">investigação e classificação</text>
+  </g>
+  <text x="910" y="128" class="k" fill="#22d3ee">COM GOVERNANÇA</text>
+  <g>
+    <rect x="910" y="142" width="250" height="62" rx="12" fill="#0b1130" stroke="#2c3577"/><text x="928" y="168" class="t">Evidências e relatórios</text><text x="928" y="189" class="s">rastreáveis, sem números inventados</text>
+    <rect x="910" y="216" width="250" height="62" rx="12" fill="#0b1130" stroke="#2c3577"/><text x="928" y="242" class="t">Auditoria</text><text x="928" y="263" class="s">verificação independente dos resultados</text>
+    <rect x="910" y="290" width="250" height="62" rx="12" fill="#0b1130" stroke="#2c3577"/><text x="928" y="316" class="t">Confiabilidade da IA</text><text x="928" y="337" class="s">avaliar o que a IA entrega</text>
+  </g>
+  <g>
+    <rect x="40" y="364" width="250" height="62" rx="12" fill="#0b1130" stroke="#2c3577"/><text x="58" y="390" class="t">Automação complexa</text><text x="58" y="411" class="s">atividades de ponta a ponta</text>
+    <rect x="910" y="364" width="250" height="62" rx="12" fill="#0b1130" stroke="#2c3577"/><text x="928" y="390" class="t">Produtos com IA</text><text x="928" y="411" class="s">da ideia ao deploy, com qualidade</text>
+  </g>
+  <text x="600" y="568" text-anchor="middle" class="s" fill="#8f96d6">Claude Code · plugins · skills · agentes · MCP · hooks · engenharia de contexto</text>
+</svg>

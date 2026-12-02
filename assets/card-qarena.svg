@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="t d">
+  <title id="t">QARENA · o playground dos QAs</title>
+  <desc id="d">Card do QARENA, plataforma educacional gratuita de prática de qualidade de software, idealizada e desenvolvida com IA: 11 laboratórios, 81 bugs plantados, missões guiadas, área de treino de documentação e versão Android.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070f"/><stop offset=".55" stop-color="#0b1236"/><stop offset="1" stop-color="#062430"/></linearGradient>
+    <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+    <style>
+      .h{font:800 38px 'Segoe UI','Inter',system-ui,sans-serif;fill:#fff;letter-spacing:2px}
+      .p{font:500 16px 'Segoe UI','Inter',system-ui,sans-serif;fill:#cfd2f5}
+      .k{font:700 11.5px 'Cascadia Code',Consolas,monospace;letter-spacing:1.4px}
+      .big{font:800 32px 'Segoe UI','Inter',system-ui,sans-serif;fill:#fff}
+      .s{font:500 12.5px 'Segoe UI','Inter',system-ui,sans-serif;fill:#a9b0e0}
+      .trace{fill:none;stroke:#1d3a66;stroke-width:1.6}
+    </style>
+  </defs>
+  <rect width="1200" height="330" rx="22" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="327" rx="21" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <path class="trace" d="M1200 60 H1130 L1100 90 H1040"/><path class="trace" d="M1200 84 H1142 L1112 114 H1066"/><circle cx="1040" cy="90" r="4" fill="#0b1236" stroke="#22d3ee"/>
+  <rect x="40" y="36" width="210" height="28" rx="14" fill="#062a33" stroke="#22d3ee"/><text x="145" y="55" text-anchor="middle" class="k" fill="#7ee8f8">PLATAFORMA EDUCACIONAL</text>
+  <rect x="260" y="36" width="96" height="28" rx="14" fill="#0d2a1b" stroke="#22c55e"/><text x="308" y="55" text-anchor="middle" class="k" fill="#86efac">GRATUITA</text>
+  <rect x="366" y="36" width="132" height="28" rx="14" fill="#1b1140" stroke="#a855f7"/><text x="432" y="55" text-anchor="middle" class="k" fill="#d8b4fe">FEITA COM IA</text>
+  <text x="40" y="110" class="h">QARENA</text>
+  <text x="40" y="140" class="p">O playground dos QAs: um sistema fictício completo, com bugs plantados de propósito, para praticar</text>
+  <text x="40" y="162" class="p">teste manual, exploratório, automação e documentação como em um time de verdade.</text>
+  <g>
+    <rect x="40" y="190" width="150" height="90" rx="14" fill="#0b1430" stroke="#24406e"/><text x="58" y="236" class="big">11</text><text x="58" y="262" class="s">laboratórios</text>
+    <rect x="202" y="190" width="150" height="90" rx="14" fill="#0b1430" stroke="#24406e"/><text x="220" y="236" class="big">81</text><text x="220" y="262" class="s">bugs plantados</text>
+    <rect x="364" y="190" width="180" height="90" rx="14" fill="#0b1430" stroke="#24406e"/><text x="382" y="232" font-family="'Segoe UI',system-ui,sans-serif" font-weight="800" font-size="20" fill="#fff">Missões QA</text><text x="382" y="262" class="s">desafios com níveis</text>
+    <rect x="556" y="190" width="200" height="90" rx="14" fill="#0b1430" stroke="#24406e"/><text x="574" y="232" font-family="'Segoe UI',system-ui,sans-serif" font-weight="800" font-size="20" fill="#fff">Treine Docs</text><text x="574" y="262" class="s">bug report, plano, regressivo</text>
+    <rect x="768" y="190" width="180" height="90" rx="14" fill="#0b1430" stroke="#24406e"/><text x="786" y="232" font-family="'Segoe UI',system-ui,sans-serif" font-weight="800" font-size="20" fill="#fff">Android</text><text x="786" y="262" class="s">APK para automação</text>
+  </g>
+  <text x="972" y="236" font-family="'Cascadia Code',Consolas,monospace" font-size="13" fill="#7ee8f8">qarenaqa.vercel.app</text>
+  <text x="972" y="258" class="s">React · TypeScript · Vite</text>
+</svg>
